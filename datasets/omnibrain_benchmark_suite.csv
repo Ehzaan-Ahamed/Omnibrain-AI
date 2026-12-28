@@ -1,0 +1,9 @@
+prompt,expected_answer,evaluation_type,domain
+"Compute 15 * 14. Reply with only the number.",210,numeric,math
+"What HTTP status code means Unauthorized? Reply with only the 3-digit number.",401,exact,coding
+"What HTTP status code means Forbidden? Reply with only the 3-digit number.",403,exact,coding
+"What is the worst-case time complexity of quicksort? Reply briefly with Big-O notation.",O(n^2),contains,coding
+"Which Python standard library module parses JSON strings?",json,contains,coding
+"What does SQL stand for?",Structured Query Language,contains,general
+"If an API latency is 250 ms per sequential call, how many milliseconds do 4 sequential calls take? Reply with the number only.",1000,numeric,math
+"Which protocol encrypts HTTP traffic over the web?",TLS,contains,reasoning

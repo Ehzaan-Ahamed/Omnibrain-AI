@@ -1,0 +1,62 @@
+[
+  {
+    "prompt": "What is the derivative of x^3? Reply with only the algebraic expression.",
+    "expected_answer": "3x^2",
+    "evaluation_type": "contains",
+    "domain": "math"
+  },
+  {
+    "prompt": "Compute 18 * 25. Reply with only the number.",
+    "expected_answer": "450",
+    "evaluation_type": "numeric",
+    "domain": "math"
+  },
+  {
+    "prompt": "What is the time complexity of binary search on a sorted array of length n? Reply briefly with Big-O notation.",
+    "expected_answer": "O(log n)",
+    "evaluation_type": "contains",
+    "domain": "coding"
+  },
+  {
+    "prompt": "Return valid JSON only with keys status and code representing HTTP 200 OK.",
+    "expected_answer": "{\"status\": \"ok\", \"code\": 200}",
+    "evaluation_type": "json_schema",
+    "domain": "coding"
+  },
+  {
+    "prompt": "Which HTTP status code specifically indicates Too Many Requests for API rate limiting? Reply with only the 3-digit number.",
+    "expected_answer": "429",
+    "evaluation_type": "exact",
+    "domain": "coding"
+  },
+  {
+    "prompt": "Which PostgreSQL feature enforces per-tenant row access policies directly inside the database engine?",
+    "expected_answer": "Row-Level Security",
+    "evaluation_type": "contains",
+    "domain": "reasoning"
+  },
+  {
+    "prompt": "Return valid JSON only with keys algorithm and store for a distributed Redis rate limiter using token bucket.",
+    "expected_answer": "{\"algorithm\": \"token_bucket\", \"store\": \"redis\"}",
+    "evaluation_type": "json_schema",
+    "domain": "coding"
+  },
+  {
+    "prompt": "If a server handles 120 requests per second, how many requests does it process in 5 minutes? Reply with the number only.",
+    "expected_answer": "36000",
+    "evaluation_type": "numeric",
+    "domain": "math"
+  },
+  {
+    "prompt": "What browser cookie flag prevents client-side JavaScript from reading session cookies via document.cookie?",
+    "expected_answer": "HttpOnly",
+    "evaluation_type": "contains",
+    "domain": "reasoning"
+  },
+  {
+    "prompt": "In the CAP theorem, what does the letter P stand for? Reply with the exact word only.",
+    "expected_answer": "Partition tolerance",
+    "evaluation_type": "contains",
+    "domain": "reasoning"
+  }
+]
